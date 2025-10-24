@@ -1,0 +1,135 @@
+body {
+    background: #143049;
+    margin: 0;
+    font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+}
+.header {
+    color: #ffffff;
+    font-size: 64px;
+    font-weight: bold;
+    padding: 32px 0 0 60px;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 8px #0a1a2b;
+}
+.linha {
+    border-top: 5px solid #f7b32b;
+    margin: 0 0 40px 0;
+}
+.container {
+    background: #f6f6f6;
+    border-radius: 24px;
+    width: 900px;
+    margin: 60px auto 0 auto;
+    padding: 48px 48px 32px 48px;
+    display: flex;
+    align-items: center;
+    gap: 48px;
+    min-height: 400px;
+    box-shadow: 0 8px 32px rgba(20,48,73,0.18);
+}
+.avatar {
+    width: 180px;
+    height: 180px;
+    background: #222;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 16px rgba(20,48,73,0.12);
+}
+.avatar img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+}
+.info {
+    background: #eaeaea;
+    border-radius: 12px;
+    width: 100%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(20,48,73,0.08);
+}
+.info-header {
+    background: #143049;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 12px 12px 0 0;
+    font-size: 28px;
+    padding: 28px 32px 28px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.nome {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.status {
+    font-size: 18px;
+    padding: 6px 18px;
+    border-radius: 20px;
+    background: #2ecc71;
+    color: #fff;
+    font-weight: 600;
+    margin-left: 16px;
+}
+.status.inativo {
+    background: #e74c3c;
+}
+.info-list {
+    padding: 32px 32px 40px 32px;
+    width: 100%;
+}
+.info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 22px;
+}
+.label {
+    font-weight: bold;
+    font-size: 22px;
+    width: 120px;
+    color: #143049;
+}
+.value {
+    font-size: 22px;
+    color: #222;
+    margin-left: 12px;
+    word-break: break-all;
+}
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin-top: 32px;
+}
+.btn-voltar{
+    padding: 16px 48px;
+    background: #eaeaea;
+    border-radius: 12px;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #000000;
+    box-shadow: 2px 2px 8px;
+    transition: background 0.2s;
+}
+.btn-voltar:hover, .btn-editar:hover {
+    background: #f7b32b;
+    color: #143049;
+}
+@media (max-width: 1000px) {
+    .container {
+        flex-direction: column;
+        width: 98vw;
+        padding: 24px;
+        gap: 24px;
+    }
+    .avatar {
+        margin-bottom: 16px;
+    }
+}
